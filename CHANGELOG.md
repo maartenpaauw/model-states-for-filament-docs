@@ -2,6 +2,17 @@
 
 All notable changes to `model-states-for-filament` will be documented in this file.
 
+## 4.3.0 - 2026-12-01
+
+### Removed
+
+- Support for PHP 8.2.
+- The `symfony/polyfill-php83` dependency, since PHP 8.3 is now the minimum required version.
+
+### Fixed
+
+- A static analysis (PHPStan) error in the state select filter callback when using newer versions of Laravel 13.
+
 ## 4.2.0 - 2026-03-23
 
 ### Added
